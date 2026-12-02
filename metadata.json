@@ -1,0 +1,6 @@
+{
+  "name": "Biraj AI Studio",
+  "description": "Premium dark-mode creative gallery and library for Biraj AI Studio creations",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

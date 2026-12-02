@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">बिराज एआई स्टुडियो</string>
+    <string name="studio_brand_name">BIRAJ AI STUDIO</string>
+    <string name="nav_library">लाइब्रेरी</string>
+    <string name="nav_studio">स्टुडियो</string>
+    <string name="nav_tools">उपकरणहरू</string>
+    <string name="nav_premium">प्रिमियम</string>
+    <string name="nav_settings">सेटिङ्स</string>
+
+    <string name="settings_title">सेटिङ्स</string>
+    <string name="settings_subtitle">प्रोफाइल, रूपरङ्ग, गोपनीयता र स्टुडियो नियन्त्रण</string>
+    <string name="settings_go_unlimited">असीमित पहुँच लिनुहोस्</string>
+    <string name="settings_go_unlimited_desc">सबै १०० एआई उपकरण र क्रेडिटहरू खोल्नुहोस्</string>
+    <string name="settings_my_profile">मेरो प्रोफाइल</string>
+    <string name="settings_account">खाता सेटिङ्स</string>
+    <string name="settings_appearance">देखावट (Appearance)</string>
+    <string name="settings_dark_mode">डार्क मोड</string>
+    <string name="settings_light_mode">लाइट मोड</string>
+    <string name="settings_language">भाषा (Language)</string>
+    <string name="settings_notifications">सूचना सेटिङ्स</string>
+    <string name="settings_privacy_security">गोपनीयता र सुरक्षा</string>
+    <string name="settings_ai_api">एआई एपीआई सेटिङ्स</string>
+    <string name="settings_storage">भण्डारण व्यवस्थापन</string>
+    <string name="settings_help_support">मद्दत र सहयोग</string>
+    <string name="settings_about">BIRAJ AI STUDIO को बारेमा</string>
+    <string name="settings_premium_access">प्रिमियम पहुँच</string>
+    <string name="settings_logout">लग आउट</string>
+    <string name="settings_logout_confirm_title">सत्रबाट लग आउट गर्ने हो?</string>
+    <string name="settings_logout_confirm_msg">तपाईं साइन-आउट गेस्ट दृश्यमा जानुहुनेछ। तपाईंको सुरक्षित लाइब्रेरी सामग्री यन्त्रमै सुरक्षित रहनेछ।</string>
+    <string name="settings_logout_confirm_btn">लग आउट</string>
+    <string name="settings_clear_cache">क्यास सफा गर्नुहोस्</string>
+    <string name="settings_cache_cleared">एप क्यास सफा गरियो।</string>
+    <string name="settings_profile_saved">प्रोफाइल स्थानीय रूपमा सुरक्षित गरियो।</string>
+    <string name="settings_logged_out_msg">स्थानीय क्रिएटर सत्रबाट साइन आउट गरियो।</string>
+    <string name="settings_signed_in_msg">स्थानीय क्रिएटर सत्रमा पुनः साइन इन गरियो।</string>
+
+    <string name="premium_current_plan_label">हालको योजना</string>
+    <string name="premium_free_no_payment">भुक्तानी आवश्यक छैन</string>
+    <string name="premium_buy_pro_plan">Pro Plan किन्नुहोस्</string>
+    <string name="premium_buy_premium_plan">Premium Plan किन्नुहोस्</string>
+    <string name="premium_continue_to_payment">भुक्तानीमा जानुहोस्</string>
+    <string name="premium_payment_method_label">भुक्तानी विधि</string>
+    <string name="premium_esewa_name">eSewa</string>
+    <string name="premium_payment_pending_title">भुक्तानी पेन्डिङ छ</string>
+    <string name="premium_payment_success_title">भुक्तानी प्रमाणित भयो</string>
+    <string name="premium_payment_failed_title">भुक्तानी असफल भयो</string>
+    <string name="premium_check_payment_status">भुक्तानी स्थिति जाँच गर्नुहोस्</string>
+    <string name="premium_try_again">फेरि प्रयास गर्नुहोस्</string>
+    <string name="premium_done_start_creating">सम्पन्न</string>
+</resources>
